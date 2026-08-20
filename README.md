@@ -210,5 +210,5 @@ gemini-3.6-flash → gemini-3.5-flash → gemini-3.5-flash-lite → gemini-3.1-f
 
 ## Submission
 
-- **GitHub Repository**: `<your-public-repo-link>`
+- **GitHub Repository**: `https://github.com/gt951436/AI_sales_agent`
 - **Demo Video**: `<your-loom-or-youtube-link>`
